@@ -1,0 +1,85 @@
+{
+  "mvp_feature_templates": {
+    "social": [
+      "User profiles with bio/avatar",
+      "Follow/unfollow system",
+      "Feed of user activity",
+      "Notifications for interactions"
+    ],
+    "content": [
+      "Create/edit/delete content",
+      "Rich text editor",
+      "Media upload (images/video)",
+      "Publishing options (private/public)"
+    ],
+    "marketplace": [
+      "Product/service listing creation",
+      "Search and filtering",
+      "Shopping cart/checkout",
+      "Payment processing (Stripe)"
+    ],
+    "saas": [
+      "User authentication",
+      "Dashboard with key metrics",
+      "Settings/preferences page",
+      "CSV export functionality"
+    ],
+    "community": [
+      "Discussion threads",
+      "Comments with voting",
+      "User reputation/karma",
+      "Moderation tools"
+    ],
+    "productivity": [
+      "Task creation and assignment",
+      "Progress tracking",
+      "Calendar/timeline view",
+      "Real-time collaboration"
+    ],
+    "ai_powered": [
+      "AI model integration (OpenAI/Claude)",
+      "Prompt templates",
+      "History/versioning",
+      "Cost tracking"
+    ],
+    "mobile_first": [
+      "Responsive design",
+      "Offline mode",
+      "Push notifications",
+      "Quick actions (bottom nav)"
+    ]
+  ],
+  "phase_2_features": {
+    "common": [
+      "Analytics dashboard",
+      "API for third-party integrations",
+      "Advanced search/filtering",
+      "Team/organization support",
+      "Custom branding",
+      "Email notifications",
+      "Mobile app (if web-first)"
+    ]
+  },
+  "market_size_estimates": {
+    "fitness": "70M gym-goers globally, $4.2B fitness app market",
+    "productivity": "120M office workers, $60B productivity software market",
+    "content_creation": "200M+ creators, $25B creator economy",
+    "finance": "1.8B adults with mobile banking, $500B fintech market",
+    "education": "1.6B learners, $200B EdTech market",
+    "healthcare": "8B people globally, $450B digital health",
+    "gaming": "3.2B gamers, $200B gaming market",
+    "travel": "1.4B annual travelers, $900B travel tech",
+    "real_estate": "380M agents/sellers annually, $80B proptech",
+    "dating": "300M active users, $5B dating app market"
+  },
+  "competitive_advantages": {
+    "ai_integration": "First to integrate latest AI models with [feature]",
+    "community": "Strong early adopter community that grows organically",
+    "speed": "Fastest implementation of [feature] on market",
+    "pricing": "More affordable than existing solutions",
+    "mobile_first": "Mobile-native experience vs desktop-first competitors",
+    "integration": "Native integrations with [popular tools]",
+    "niche_focus": "Designed specifically for [niche] vs generalist tools",
+    "founder_expertise": "Built by [niche] experts, not outsiders"
+  }
+}
